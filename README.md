@@ -1,4 +1,4 @@
-# PKCE Recap
+# Oauth2 Recap
 
 ## Server-Side Configuration (Spring)
 
@@ -13,7 +13,7 @@ Configure on the server, in Spring's `application.yml`, which authentication ser
 
 ---
 
-## The OAuth2 Flow with PKCE
+## The OAuth2 Flow
 
 ### 1. Initial Request (unauthenticated)
 
